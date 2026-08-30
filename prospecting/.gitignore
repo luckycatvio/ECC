@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+raw_firms.jsonl
+graded_firms.jsonl
+scored_firms.csv
+summary.txt
